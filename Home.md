@@ -1,1 +1,1 @@
-Welcome to the Junk wiki!
+Welcome to the Junk wiki!?
